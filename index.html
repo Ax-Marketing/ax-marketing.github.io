@@ -502,6 +502,114 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #2B
 .ax-glass-hdr.is-light .ax-head-logo-w{display:none !important}
 .ax-hero{padding-top:104px !important}
 }
+
+/* ===== Case advocacia tributária · seção fixa na rolagem ===== */
+.ax-story.is-live{height:520vh}
+.ax-story.is-live .ax-story-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.ax-story-pin{display:flex;align-items:center;background:radial-gradient(1200px 600px at 85% 20%,rgba(43,176,230,.14),transparent 60%),radial-gradient(900px 500px at 10% 100%,rgba(8,93,184,.35),transparent 60%),#0B2240}
+.ax-story-in{width:100%;max-width:1200px;margin:0 auto;padding:96px 24px 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.ax-story-copy{display:flex;flex-direction:column;gap:28px;min-width:0}
+.ax-story-kicker{font-family:Poppins,sans-serif;font-size:14px;font-weight:500;color:#9FDCF5}
+.ax-story-texts{display:grid}
+.st{grid-area:1/1;display:flex;flex-direction:column;gap:18px;opacity:0;transform:translateY(24px);filter:blur(4px);transition:opacity .55s var(--t-ease),transform .55s var(--t-ease),filter .55s var(--t-ease);pointer-events:none;visibility:hidden}
+.st h2{margin:0;font-family:Poppins,sans-serif;font-weight:600;font-size:clamp(30px,3.4vw,46px);line-height:1.15;letter-spacing:-.015em;color:#FFFFFF;text-wrap:balance}
+.st p{margin:0;font-size:18px;line-height:1.6;color:#C9D6E8;max-width:520px}
+.ax-story-time{color:#2BB0E6}
+.ax-story-cta{align-self:flex-start;display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:#FFFFFF;color:#0C56A3 !important;font-family:Poppins,sans-serif;font-weight:500;font-size:16px;text-decoration:none;margin-top:6px}
+.ax-story-dots{display:flex;align-items:center;gap:8px}
+.ax-story-dots i{width:8px;height:8px;border-radius:999px;background:rgba(255,255,255,.22);transition:width .4s var(--t-ease),background .4s ease}
+.ax-story-count{margin-left:10px;font-size:13px;color:#8FA3BF;font-variant-numeric:tabular-nums;display:inline-flex;gap:4px}
+.ax-story-count b{display:none;font-weight:600;color:#FFFFFF}
+.ax-story-stage{position:relative;display:grid;min-height:460px;align-items:center;justify-items:center}
+.sv{grid-area:1/1;width:100%;display:flex;flex-direction:column;align-items:center;gap:14px;opacity:0;transform:translateY(30px) scale(.97);filter:blur(6px);transition:opacity .6s var(--t-ease),transform .6s var(--t-ease),filter .6s var(--t-ease);visibility:hidden}
+.ax-story.is-live[data-step="0"] .st-0,.ax-story.is-live[data-step="0"] .sv-0{opacity:1;transform:none;filter:none;pointer-events:auto;visibility:visible}.ax-story.is-live[data-step="0"] .d-0{width:28px;background:#2BB0E6}.ax-story.is-live[data-step="0"] .c-0{display:inline}.ax-story.is-live[data-step="1"] .st-1,.ax-story.is-live[data-step="1"] .sv-1{opacity:1;transform:none;filter:none;pointer-events:auto;visibility:visible}.ax-story.is-live[data-step="1"] .d-1{width:28px;background:#2BB0E6}.ax-story.is-live[data-step="1"] .c-1{display:inline}.ax-story.is-live[data-step="2"] .st-2,.ax-story.is-live[data-step="2"] .sv-2{opacity:1;transform:none;filter:none;pointer-events:auto;visibility:visible}.ax-story.is-live[data-step="2"] .d-2{width:28px;background:#2BB0E6}.ax-story.is-live[data-step="2"] .c-2{display:inline}.ax-story.is-live[data-step="3"] .st-3,.ax-story.is-live[data-step="3"] .sv-3{opacity:1;transform:none;filter:none;pointer-events:auto;visibility:visible}.ax-story.is-live[data-step="3"] .d-3{width:28px;background:#2BB0E6}.ax-story.is-live[data-step="3"] .c-3{display:inline}.ax-story.is-live[data-step="4"] .st-4,.ax-story.is-live[data-step="4"] .sv-4{opacity:1;transform:none;filter:none;pointer-events:auto;visibility:visible}.ax-story.is-live[data-step="4"] .d-4{width:28px;background:#2BB0E6}.ax-story.is-live[data-step="4"] .c-4{display:inline}
+.st,.sv{transition-property:opacity,transform,filter,visibility}
+/* 1 · relógio */
+.sv-clock{font-family:Poppins,sans-serif;font-weight:600;font-size:clamp(96px,11vw,168px);line-height:1;letter-spacing:-.03em;color:#2BB0E6;text-shadow:0 20px 60px rgba(43,176,230,.35);font-variant-numeric:tabular-nums}
+.sv-quote{display:flex;gap:14px;align-items:flex-start;width:100%;max-width:460px;padding:18px 20px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#FFFFFF}
+.sv-av{flex:none;width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:14px;font-weight:600;color:#9FDCF5;border:1.5px solid #2BB0E6}
+.sv-quote div{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.sv-quote strong{font-family:Poppins,sans-serif;font-size:16px;font-weight:600}
+.sv-quote span{font-size:13px;color:#8FA3BF}
+.sv-quote p{margin:8px 0 0;font-size:16px;color:#FFFFFF}
+.sv-quote em{font-style:normal;font-size:12px;color:#9FDCF5;align-self:flex-end;white-space:nowrap}
+/* 2 · manhã e tarde */
+.sv-day{position:relative;width:100%;max-width:480px;padding:28px 26px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);display:grid;grid-template-columns:1fr 1fr;row-gap:16px}
+.sv-day-line{grid-column:1/3;position:relative;height:2px;background:rgba(255,255,255,.18);margin:9px 9px 0}
+.sv-day-fill{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,#2BB0E6,#E9B949);transition:width 1.2s var(--t-ease) .3s}
+.ax-story.is-live[data-step="1"] .sv-day-fill,.ax-story.is-live[data-step="2"] .sv-day-fill{width:100%}
+.sv-day-pt{display:flex;flex-direction:column;gap:4px}
+.sv-day-pt b{position:absolute;top:30px;width:18px;height:18px;border-radius:50%;border:2px solid #2BB0E6;background:#0B2240}
+.sv-am b{left:26px;background:#2BB0E6;box-shadow:0 0 0 6px rgba(43,176,230,.2)}
+.sv-pm{align-items:flex-end;text-align:right}.sv-pm b{right:26px;border-color:#E9B949}
+.sv-day-pt strong{font-family:Poppins,sans-serif;color:#FFFFFF;font-size:17px;font-weight:600}
+.sv-day-pt span{font-size:14px;color:#8FA3BF}.sv-pm span{color:#E9B949}
+/* 3 · conversa */
+.sv-phone{width:100%;max-width:340px;border-radius:34px;padding:10px;background:#0E1B2E;border:1px solid rgba(255,255,255,.16);box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.sv-ph-top{display:flex;gap:10px;align-items:center;padding:12px 14px;background:#FFFFFF;border-radius:26px 26px 0 0;color:#1A2433}
+.sv-ph-av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#085DB8,#164576);color:#FFFFFF;display:inline-flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:13px;font-weight:600}
+.sv-ph-top div{display:flex;flex-direction:column;min-width:0}.sv-ph-top strong{font-size:14px;font-weight:600}.sv-ph-top div span{font-size:11.5px;color:#4A5668;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sv-ph-chat{display:flex;flex-direction:column;gap:6px;padding:12px;background:#EFEAE2;border-radius:0 0 26px 26px}
+.sv-ph-chat p{margin:0;max-width:84%;padding:7px 10px 5px;border-radius:10px;font-size:13px;line-height:1.4;color:#1A2433;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.sv-ph-chat p b{display:block;font-size:11.5px;color:#C0405E;font-weight:600}
+.sv-ph-chat small{display:block;text-align:right;font-size:10px;color:#8A94A3}
+.sv-ph-chat .in{align-self:flex-start;background:#FFFFFF}.sv-ph-chat .out{align-self:flex-end;background:#D9FDD3}
+.sv-ph-chat p{opacity:0;transform:translateY(8px);transition:opacity .4s var(--t-ease),transform .4s var(--t-ease)}
+.ax-story.is-live[data-step="2"] .sv-ph-chat p{opacity:1;transform:none}
+.ax-story.is-live[data-step="2"] .sv-ph-chat p:nth-child(1){transition-delay:200ms}.ax-story.is-live[data-step="2"] .sv-ph-chat p:nth-child(2){transition-delay:420ms}.ax-story.is-live[data-step="2"] .sv-ph-chat p:nth-child(3){transition-delay:640ms}.ax-story.is-live[data-step="2"] .sv-ph-chat p:nth-child(4){transition-delay:860ms}.ax-story.is-live[data-step="2"] .sv-ph-chat p:nth-child(5){transition-delay:1080ms}.ax-story.is-live[data-step="2"] .sv-ph-chat p:nth-child(6){transition-delay:1300ms}
+.sv-note{font-size:12px;color:#8FA3BF}
+/* 4 · checklist */
+.sv-list{list-style:none;margin:0;padding:0;width:100%;max-width:460px;display:flex;flex-direction:column;gap:12px}
+.sv-list li{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);opacity:0;transform:translateX(16px);transition:opacity .45s var(--t-ease),transform .45s var(--t-ease)}
+.ax-story.is-live[data-step="3"] .sv-list li{opacity:1;transform:none}
+.ax-story.is-live[data-step="3"] .sv-list li:nth-child(2){transition-delay:180ms}.ax-story.is-live[data-step="3"] .sv-list li:nth-child(3){transition-delay:360ms}
+.sv-list b{flex:none;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:14px;color:#FFFFFF;background:#085DB8}
+.sv-list .wait{border-color:rgba(233,185,73,.45);background:rgba(233,185,73,.06)}
+.sv-list .wait b{background:transparent;border:2px dashed #E9B949;animation:tsSpin 2.4s linear infinite}
+.sv-list div{display:flex;flex-direction:column;gap:2px}.sv-list strong{font-family:Poppins,sans-serif;color:#FFFFFF;font-size:16px;font-weight:600}.sv-list span{font-size:14px;color:#8FA3BF}.sv-list .wait span{color:#E9B949}
+/* 5 · ordem */
+.sv-steps{list-style:none;margin:0;padding:0;width:100%;max-width:470px;display:flex;flex-direction:column}
+.sv-steps li{display:flex;gap:18px;padding:18px 0;border-top:1px solid rgba(255,255,255,.14);opacity:0;transform:translateY(10px);transition:opacity .45s var(--t-ease),transform .45s var(--t-ease)}
+.sv-steps li:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
+.ax-story.is-live[data-step="4"] .sv-steps li{opacity:1;transform:none}
+.ax-story.is-live[data-step="4"] .sv-steps li:nth-child(2){transition-delay:160ms}.ax-story.is-live[data-step="4"] .sv-steps li:nth-child(3){transition-delay:320ms}
+.sv-steps b{font-family:Poppins,sans-serif;font-size:22px;font-weight:600;color:#2BB0E6;min-width:34px}
+.sv-steps div{display:flex;flex-direction:column;gap:4px}.sv-steps strong{font-family:Poppins,sans-serif;color:#FFFFFF;font-size:17px;font-weight:600}.sv-steps span{font-size:14.5px;line-height:1.5;color:#C9D6E8}
+@media (max-width:760px){
+.ax-story.is-live{height:560vh}
+.ax-story.is-live .ax-story-in{grid-template-columns:minmax(0,1fr);gap:22px;padding:84px 20px 24px;align-content:center;height:100%}
+.ax-story.is-live .ax-story-stage{order:-1;min-height:0;height:min(40svh,330px)}
+.ax-story-copy{gap:16px}
+.st h2{font-size:26px}.st p{font-size:15.5px}
+.ax-story-kicker{font-size:12.5px}
+.sv-clock{font-size:96px}
+.sv-quote{padding:12px 14px}.sv-quote p{font-size:14px;margin-top:4px}
+.ax-story-stage{overflow:hidden}
+.sv-phone{max-width:240px;padding:7px;border-radius:26px}.sv-ph-top{padding:8px 10px;border-radius:20px 20px 0 0}.sv-ph-top strong{font-size:12px}.sv-ph-av{width:26px;height:26px;font-size:11px}.sv-ph-chat{border-radius:0 0 20px 20px}
+.sv-ph-chat{padding:8px;gap:4px}.sv-ph-chat p{font-size:11px;padding:5px 8px 4px}
+.sv-ph-chat p:nth-child(2),.sv-ph-chat p:nth-child(4),.sv-ph-chat p:nth-child(5){display:none}
+.sv-note{display:none}
+.sv-list{gap:8px}.sv-list li{padding:12px 14px}
+.sv-steps li{padding:12px 0;gap:12px}.sv-steps span{display:none}.sv-steps b{font-size:18px}.sv-steps strong{font-size:16px}
+.sv-day{padding:22px 18px}
+}
+
+/* sem rolagem fixa (prévia no canvas, Figma, navegador sem JS): os 5 passos aparecem em sequência */
+.ax-story:not(.is-live) .ax-story-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:72px;padding:112px 24px}
+.ax-story:not(.is-live) .ax-story-copy,.ax-story:not(.is-live) .ax-story-texts,.ax-story:not(.is-live) .ax-story-stage{display:contents}
+.ax-story:not(.is-live) .ax-story-kicker{grid-column:1/-1;grid-row:1;text-align:center}
+.ax-story:not(.is-live) .ax-story-dots{display:none}
+.ax-story:not(.is-live) .st,.ax-story:not(.is-live) .sv,.ax-story:not(.is-live) .sv-ph-chat p,.ax-story:not(.is-live) .sv-list li,.ax-story:not(.is-live) .sv-steps li{opacity:1;transform:none;filter:none;visibility:visible;pointer-events:auto;transition:none}
+.ax-story:not(.is-live) .st{grid-column:1;align-self:center}
+.ax-story:not(.is-live) .sv{grid-column:2}
+.ax-story:not(.is-live) .sv-day-fill{width:100%}
+.ax-story:not(.is-live) .st-0,.ax-story:not(.is-live) .sv-0{grid-row:2}.ax-story:not(.is-live) .st-1,.ax-story:not(.is-live) .sv-1{grid-row:3}.ax-story:not(.is-live) .st-2,.ax-story:not(.is-live) .sv-2{grid-row:4}.ax-story:not(.is-live) .st-3,.ax-story:not(.is-live) .sv-3{grid-row:5}.ax-story:not(.is-live) .st-4,.ax-story:not(.is-live) .sv-4{grid-row:6}
+@media (max-width:760px){
+.ax-story:not(.is-live) .ax-story-in{grid-template-columns:minmax(0,1fr);row-gap:28px;padding:72px 20px}
+.ax-story:not(.is-live) .st,.ax-story:not(.is-live) .sv{grid-column:1}
+.ax-story:not(.is-live) .sv-0{grid-row:2}.ax-story:not(.is-live) .st-0{grid-row:3;margin-bottom:28px}.ax-story:not(.is-live) .sv-1{grid-row:4}.ax-story:not(.is-live) .st-1{grid-row:5;margin-bottom:28px}.ax-story:not(.is-live) .sv-2{grid-row:6}.ax-story:not(.is-live) .st-2{grid-row:7;margin-bottom:28px}.ax-story:not(.is-live) .sv-3{grid-row:8}.ax-story:not(.is-live) .st-3{grid-row:9;margin-bottom:28px}.ax-story:not(.is-live) .sv-4{grid-row:10}.ax-story:not(.is-live) .st-4{grid-row:11;margin-bottom:28px}
+}
+@media (prefers-reduced-motion: reduce){.st,.sv,.sv-ph-chat p,.sv-list li,.sv-steps li,.sv-day-fill,.ax-story-dots i{transition:none !important}.sv-list .wait b{animation:none}}
 </style>
 </helmet>
 <div style="font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; color: #1A2433; background: #FFFFFF; width: 100%; min-width: 0">
@@ -586,6 +694,32 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #2B
 <sc-for list="{{kw}}" as="k" hint-placeholder-count="14"><span style="display: inline-flex; align-items: center; gap: 32px; white-space: nowrap">{{k}}<span style="width: 8px; height: 8px; border-radius: 2px; background: #2BB0E6; transform: rotate(45deg)"></span></span></sc-for>
 </div>
 </div>
+
+<!-- CASE ADVOCACIA TRIBUTÁRIA · ROLAGEM FIXA -->
+<section id="case" class="ax-story" data-step="0" data-sec="Case advocacia tributária" aria-labelledby="case-titulo" style="background: #0B2240; position: relative">
+<div class="ax-story-pin">
+<div class="ax-story-in">
+<div class="ax-story-copy">
+<span class="ax-story-kicker" id="case-titulo">Case real · escritório de advocacia tributária</span>
+<div class="ax-story-texts">
+<div class="st st-0"><h2>O primeiro contrato chegou às <span class="ax-story-time">17:51</span></h2><p>Do mesmo dia em que organizamos com ele o comercial do escritório.</p></div>
+<div class="st st-1"><h2>Tudo começou com uma manhã de <span class="hl-w">trabalho</span>.</h2><p>Antes de falar em anúncios, sentamos com o advogado para estruturar as orientações comerciais do escritório.</p></div>
+<div class="st st-2"><h2>Na mesma tarde, o primeiro contrato <span class="hl-w">saiu</span>.</h2><p>Ele aplicou o que combinamos e mandou esta mensagem no grupo. Em menos de uma semana, o investimento já tinha virado retorno.</p></div>
+<div class="st st-3"><h2>E as campanhas ainda nem tinham <span class="hl-w">começado</span>.</h2><p>O contrato não veio de um anúncio novo. Veio da forma de conduzir a venda.</p></div>
+<div class="st st-4"><h2>Primeiro, o fechamento. Depois, o <span class="hl-w">tráfego</span>.</h2><p>Muitas vezes a empresa não precisa de mais leads, e sim de mais alinhamento comercial. Por isso, na Ax, organizamos o fechamento antes de acelerar os anúncios.</p><a class="ax-btn ax-story-cta" href="#diagnostico" onClick="{{openQuiz}}">Quero o meu diagnóstico gratuito</a></div>
+</div>
+<div class="ax-story-dots" aria-hidden="true"><i class="d-0"></i><i class="d-1"></i><i class="d-2"></i><i class="d-3"></i><i class="d-4"></i><span class="ax-story-count"><b class="c-0">01</b><b class="c-1">02</b><b class="c-2">03</b><b class="c-3">04</b><b class="c-4">05</b> / 05</span></div>
+</div>
+<div class="ax-story-stage" aria-hidden="true">
+<div class="sv sv-0"><div class="sv-clock">17:51</div><div class="sv-quote"><span class="sv-av">Adv</span><div><strong>Cliente Ax</strong><span>Advogado tributarista</span><p>“…fechei o nosso primeiro contrato juntos!”</p></div><em>17:51 ✓✓</em></div></div>
+<div class="sv sv-1"><div class="sv-day"><div class="sv-day-line"><i class="sv-day-fill"></i></div><div class="sv-day-pt sv-am"><b></b><strong>Manhã</strong><span>Orientações comerciais</span></div><div class="sv-day-pt sv-pm"><b></b><strong>Tarde</strong><span>O que aconteceu?</span></div></div></div>
+<div class="sv sv-2"><div class="sv-phone"><div class="sv-ph-top"><span class="sv-ph-av">Ax</span><div><strong>Ax | Escritório do cliente</strong><span>Cliente, João, Ax…</span></div></div><div class="sv-ph-chat"><p class="in">Pessoal, apliquei as técnicas que o João me passou hj cedo e fechei o nosso primeiro contrato juntos! 🔥<small>17:51</small></p><p class="in">Mandando para o cliente assinar agora<small>17:51</small></p><p class="out">Boraaaaa! 🔥<small>17:52</small></p><p class="out">É só o começo.<small>17:52</small></p><p class="out">Imagina quando iniciarmos as campanhas com todos os alinhamentos comerciais? Hahaha!<small>17:53</small></p><p class="in"><b>Cliente</b>Vai ser lindo demais ❤️<small>17:53</small></p></div></div><span class="sv-note">Conversa reproduzida do grupo do cliente.</span></div>
+<div class="sv sv-3"><ul class="sv-list"><li class="ok"><b>✓</b><div><strong>Orientações comerciais</strong><span>Estruturadas pela manhã</span></div></li><li class="ok"><b>✓</b><div><strong>Primeiro contrato</strong><span>Fechado na mesma tarde</span></div></li><li class="wait"><b></b><div><strong>Campanhas de tráfego</strong><span>Ainda não tinham começado</span></div></li></ul></div>
+<div class="sv sv-4"><ol class="sv-steps"><li><b>01</b><div><strong>Organizar o fechamento</strong><span>Orientações claras para conduzir cada cliente até o contrato.</span></div></li><li><b>02</b><div><strong>Acelerar o tráfego</strong><span>Com o comercial pronto, cada lead novo encontra um processo para fechar.</span></div></li><li><b>03</b><div><strong>Vendas como consequência</strong><span>O resultado passa a vir do processo, e não da sorte.</span></div></li></ol></div>
+</div>
+</div>
+</div>
+</section>
 
 <!-- DIFERENCIAL -->
 <section data-sec="Nosso diferencial" style="position: relative; overflow: hidden; background: linear-gradient(135deg, #085DB8 0%, #164576 100%)">
@@ -1084,7 +1218,7 @@ this.setState({ rotPrev: cur, rot: (cur + 1) % 3 });
 }, 5500);
 }
 componentWillUnmount() {
-try { if (this._hdrOff) this._hdrOff(); } catch (e) {}
+try { if (this._hdrOff) this._hdrOff(); if (this._storyOff) this._storyOff(); } catch (e) {}
 if (this._rotTimer) clearInterval(this._rotTimer);
 try { if (this._tIO) this._tIO.disconnect(); if (this._tOnResize) window.removeEventListener('resize', this._tOnResize); (this._tOff || []).forEach((f) => f()); } catch (e) {}
 clearTimeout(this._qBurstT);
@@ -1104,6 +1238,7 @@ const r = tab.getBoundingClientRect(), lr = list.getBoundingClientRect();
 if (list.scrollWidth > list.clientWidth && (r.left < lr.left || r.right > lr.right)) { try { list.scrollTo({ left: tab.offsetLeft - 20, behavior: this._tReduce() ? 'auto' : 'smooth' }); } catch (e) {} }
 }
 _tMount() {
+try { const st = document.querySelector('.ax-story'); if (st) { const N = 5; const upd = () => { const live = window.innerHeight < 2400; st.classList.toggle('is-live', live); if (!live) return; const r = st.getBoundingClientRect(); const span = st.offsetHeight - window.innerHeight; const p = span > 0 ? Math.min(0.9999, Math.max(0, -r.top / span)) : 0; const k = String(Math.floor(p * N)); if (st.getAttribute('data-step') !== k) st.setAttribute('data-step', k); }; upd(); window.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); this._storyOff = () => { window.removeEventListener('scroll', upd); window.removeEventListener('resize', upd); }; } } catch (e) {}
 try { const hdr = document.querySelector('.ax-glass-hdr'), hero = document.querySelector('#topo'); if (hdr && hero) { const upd = () => { const lim = hdr.offsetHeight + 4; hdr.classList.toggle('is-light', hero.getBoundingClientRect().bottom < lim); }; upd(); window.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); this._hdrOff = () => { window.removeEventListener('scroll', upd); window.removeEventListener('resize', upd); }; } } catch (e) {}
 document.addEventListener('touchstart', () => {}, { passive: true });
 this._tSel = (this.state && this.state.svcSel != null) ? this.state.svcSel : 0;
