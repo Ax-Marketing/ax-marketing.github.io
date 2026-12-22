@@ -472,9 +472,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #2B
 }
 
 /* Menu flutuante de vidro fosco: escuro sobre a abertura, claro no resto da página */
-.ax-glass-hdr{padding:14px 24px 0;margin-bottom:-90px;pointer-events:none}
+.ax-glass-hdr{padding:0 24px;height:0;overflow:visible;display:flow-root;pointer-events:none}
+.ax-glass-hdr .ax-head{margin-top:14px !important}
+.ax-glass-hdr .ax-head-logo,.ax-glass-hdr .ax-head-logo-w{width:54px !important;height:42px !important;object-fit:cover;object-position:left center}
 .ax-glass-hdr .ax-head{pointer-events:auto;max-width:1200px !important;padding:8px 8px 8px 22px !important;border-radius:999px;-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);background:rgba(11,34,64,.26);border:1px solid rgba(255,255,255,.22);box-shadow:0 12px 34px -16px rgba(5,15,30,.6),inset 0 1px 0 rgba(255,255,255,.14);transition:background .35s ease,border-color .35s ease,box-shadow .35s ease}
-.ax-glass-hdr .ax-head-logo{height:40px !important;display:none !important}
+.ax-glass-hdr .ax-head-logo{display:none !important}
 .ax-glass-hdr .ax-head-logo-w{display:block !important}
 .ax-glass-hdr .ax-nav a{color:#FFFFFF !important;transition:color .3s ease}
 .ax-glass-hdr .ax-nav a:hover{color:#9FDCF5 !important}
@@ -488,15 +490,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #2B
 .ax-hero{padding-top:150px !important}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.ax-glass-hdr .ax-head{background:rgba(11,34,64,.85)}.ax-glass-hdr.is-light .ax-head{background:rgba(255,255,255,.95)}}
 @media (max-width:760px){
-.ax-glass-hdr{padding:10px 12px 0;margin-bottom:-68px}
+.ax-glass-hdr{padding:0 12px}
+.ax-glass-hdr .ax-head{margin-top:10px !important}
 .ax-glass-hdr .ax-head{padding:6px 6px 6px 16px !important}
 .ax-glass-hdr .ax-head-cta{padding:0 14px !important;border-radius:999px !important;white-space:nowrap;font-size:13.5px !important}
 .ax-glass-hdr .ax-head{gap:10px !important}
 .ax-glass-hdr .ax-head-sym{display:none !important}
-.ax-glass-hdr .ax-head-logo-w{display:block !important;height:26px !important;max-width:150px;object-fit:contain;object-position:left center}
-.ax-glass-hdr.is-light .ax-head-logo{display:none !important}
+.ax-glass-hdr .ax-head-logo-w{display:block !important;width:44px !important;height:34px !important}
+.ax-glass-hdr .ax-head-logo{width:44px !important;height:34px !important}
+.ax-glass-hdr.is-light .ax-head-logo{display:block !important}
 .ax-glass-hdr.is-light .ax-head-logo-w{display:none !important}
-.ax-glass-hdr.is-light .ax-head-sym{display:block !important}
 .ax-hero{padding-top:104px !important}
 }
 </style>
