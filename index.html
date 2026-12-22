@@ -470,6 +470,35 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #2B
 .t-flip:hover .t-flip-card{transform:none}.t-flip.is-flipped .t-flip-card,.t-flip.is-flipped:hover .t-flip-card{transform:rotateY(180deg)}
 .is-in .t-status,.is-in .t-status-spin,.is-in .t-status-pend,.is-in .t-status-done,.is-in .t-typing,.is-in .t-online{animation:none !important}
 }
+
+/* Menu flutuante de vidro fosco: escuro sobre a abertura, claro no resto da página */
+.ax-glass-hdr{padding:14px 24px 0;margin-bottom:-90px;pointer-events:none}
+.ax-glass-hdr .ax-head{pointer-events:auto;max-width:1200px !important;padding:8px 8px 8px 22px !important;border-radius:999px;-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);background:rgba(11,34,64,.26);border:1px solid rgba(255,255,255,.22);box-shadow:0 12px 34px -16px rgba(5,15,30,.6),inset 0 1px 0 rgba(255,255,255,.14);transition:background .35s ease,border-color .35s ease,box-shadow .35s ease}
+.ax-glass-hdr .ax-head-logo{height:40px !important;display:none !important}
+.ax-glass-hdr .ax-head-logo-w{display:block !important}
+.ax-glass-hdr .ax-nav a{color:#FFFFFF !important;transition:color .3s ease}
+.ax-glass-hdr .ax-nav a:hover{color:#9FDCF5 !important}
+.ax-glass-hdr .ax-head-cta{border-radius:999px !important;padding:0 22px !important;background:#FFFFFF !important;color:#0C56A3 !important}
+.ax-glass-hdr.is-light .ax-head{background:rgba(255,255,255,.66);border-color:rgba(255,255,255,.7);box-shadow:0 10px 32px -14px rgba(11,34,64,.4),inset 0 1px 0 rgba(255,255,255,.8)}
+.ax-glass-hdr.is-light .ax-head-logo{display:block !important}
+.ax-glass-hdr.is-light .ax-head-logo-w{display:none !important}
+.ax-glass-hdr.is-light .ax-nav a{color:#0B2240 !important}
+.ax-glass-hdr.is-light .ax-nav a:hover{color:#0C56A3 !important}
+.ax-glass-hdr.is-light .ax-head-cta{background:linear-gradient(135deg,#085DB8 0%,#164576 100%) !important;color:#FFFFFF !important}
+.ax-hero{padding-top:150px !important}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.ax-glass-hdr .ax-head{background:rgba(11,34,64,.85)}.ax-glass-hdr.is-light .ax-head{background:rgba(255,255,255,.95)}}
+@media (max-width:760px){
+.ax-glass-hdr{padding:10px 12px 0;margin-bottom:-68px}
+.ax-glass-hdr .ax-head{padding:6px 6px 6px 16px !important}
+.ax-glass-hdr .ax-head-cta{padding:0 14px !important;border-radius:999px !important;white-space:nowrap;font-size:13.5px !important}
+.ax-glass-hdr .ax-head{gap:10px !important}
+.ax-glass-hdr .ax-head-sym{display:none !important}
+.ax-glass-hdr .ax-head-logo-w{display:block !important;height:26px !important;max-width:150px;object-fit:contain;object-position:left center}
+.ax-glass-hdr.is-light .ax-head-logo{display:none !important}
+.ax-glass-hdr.is-light .ax-head-logo-w{display:none !important}
+.ax-glass-hdr.is-light .ax-head-sym{display:block !important}
+.ax-hero{padding-top:104px !important}
+}
 </style>
 </helmet>
 <div style="font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; color: #1A2433; background: #FFFFFF; width: 100%; min-width: 0">
@@ -478,9 +507,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #2B
 <div class="ax-topbar" data-sec="Faixa de topo" style="color: #FFFFFF; padding: 10px 24px; display: flex; justify-content: center; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 14px; text-align: center; background: #0B2240"><span><b style="font-weight: 600">Atingimos 85% das metas</b> dos clientes no terceiro trimestre de 2026. Você pode ser o próximo!</span></div>
 
 <!-- MENU -->
-<header data-sec="Menu" style="position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.92); backdrop-filter: saturate(180%) blur(14px); -webkit-backdrop-filter: saturate(180%) blur(14px); border-bottom: 1px solid #D5DCE6">
+<header class="ax-glass-hdr" data-sec="Menu" style="position: sticky; top: 0; z-index: 50">
 <div class="ax-head" style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 24px">
-<a href="#topo" aria-label="Ax: início" style="justify-self: start; display: inline-flex; align-items: center; min-height: 44px"><img class="ax-head-logo" src="assets/bdfb12af20a3dc75495a6cf96e2dc945.png" alt="Ax, marketing como decisão de negócio" style="height: 48px; width: auto; display: block"><img class="ax-head-sym" src="assets/33667eb41c1f9cd0e124e1365ab70a82.png" alt="" aria-hidden="true" style="height: 30px; width: auto; display: none"></a>
+<a href="#topo" aria-label="Ax: início" style="justify-self: start; display: inline-flex; align-items: center; min-height: 44px"><img class="ax-head-logo" src="assets/bdfb12af20a3dc75495a6cf96e2dc945.png" alt="Ax, marketing como decisão de negócio" style="height: 48px; width: auto; display: block"><img class="ax-head-logo-w" src="assets/634b74093e7f2cd3d05dcba0af01a1ea.png" alt="" aria-hidden="true" style="height: 40px; width: auto; display: none"><img class="ax-head-sym" src="assets/33667eb41c1f9cd0e124e1365ab70a82.png" alt="" aria-hidden="true" style="height: 30px; width: auto; display: none"></a>
 <nav class="ax-nav" aria-label="Menu principal" style="display: flex; gap: 32px; font-family: Poppins, sans-serif; font-size: 15px; font-weight: 500; justify-content: center; align-items: center">
 <a href="#solucoes" style="color: #1A2433; text-decoration: none">Soluções</a>
 <a href="#operacao" style="color: #1A2433; text-decoration: none">Operação</a>
@@ -1052,6 +1081,7 @@ this.setState({ rotPrev: cur, rot: (cur + 1) % 3 });
 }, 5500);
 }
 componentWillUnmount() {
+try { if (this._hdrOff) this._hdrOff(); } catch (e) {}
 if (this._rotTimer) clearInterval(this._rotTimer);
 try { if (this._tIO) this._tIO.disconnect(); if (this._tOnResize) window.removeEventListener('resize', this._tOnResize); (this._tOff || []).forEach((f) => f()); } catch (e) {}
 clearTimeout(this._qBurstT);
@@ -1071,6 +1101,7 @@ const r = tab.getBoundingClientRect(), lr = list.getBoundingClientRect();
 if (list.scrollWidth > list.clientWidth && (r.left < lr.left || r.right > lr.right)) { try { list.scrollTo({ left: tab.offsetLeft - 20, behavior: this._tReduce() ? 'auto' : 'smooth' }); } catch (e) {} }
 }
 _tMount() {
+try { const hdr = document.querySelector('.ax-glass-hdr'), hero = document.querySelector('#topo'); if (hdr && hero) { const upd = () => { const lim = hdr.offsetHeight + 4; hdr.classList.toggle('is-light', hero.getBoundingClientRect().bottom < lim); }; upd(); window.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); this._hdrOff = () => { window.removeEventListener('scroll', upd); window.removeEventListener('resize', upd); }; } } catch (e) {}
 document.addEventListener('touchstart', () => {}, { passive: true });
 this._tSel = (this.state && this.state.svcSel != null) ? this.state.svcSel : 0;
 this._tPill();
